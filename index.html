@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Physics Test Result</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+
+<div class="container" id="result">
+
+
+<h1>Physics Test Result</h1>
+
+
+<select id="classSelect" onchange="selectClass()">
+
+<option value="">Select Class</option>
+
+<option>9th Boys</option>
+<option>9th Girls</option>
+<option>10th Boys</option>
+<option>10th Girls</option>
+
+</select>
+
+
+
+<select id="listOption" style="display:none" onchange="listChange()">
+
+<option value="">Select List</option>
+
+<option value="new">New List</option>
+
+</select>
+
+
+
+
+<div id="newBox" style="display:none">
+
+
+<input id="listName" placeholder="List Name">
+
+
+<input type="date" id="date">
+
+
+<input type="number" id="totalMarks" placeholder="Total Marks">
+
+
+<button onclick="createList()">
+Create List
+</button>
+
+
+</div>
+
+
+
+
+
+<div id="savedBox" style="display:none">
+
+
+<h3>Saved Lists</h3>
+
+
+<select id="savedLists" onchange="openSaved()">
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div id="testBox" style="display:none">
+
+
+<h3 id="currentTitle"></h3>
+
+
+<button onclick="newTest()">
++ Add New Test
+</button>
+
+
+<div id="testFields" style="display:none">
+
+
+<input type="date" id="newDate">
+
+
+<input type="number" id="newTotal" placeholder="Total Marks">
+
+
+</div>
+
+
+
+<br>
+
+
+<h3>Students</h3>
+
+
+<button onclick="addStudent()">
++ Add Student
+</button>
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>#</th>
+<th>Name</th>
+<th>Marks</th>
+<th>Delete</th>
+
+</tr>
+
+</thead>
+
+
+<tbody id="students">
+
+</tbody>
+
+
+</table>
+
+
+
+<button onclick="saveTest()">
+Save Test
+</button>
+
+
+<button onclick="downloadPNG()">
+Download PNG
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
